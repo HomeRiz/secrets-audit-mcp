@@ -6,7 +6,7 @@
     "url": "https://github.com/eltociear/secrets-audit-mcp",
     "source": "github"
   },
-  "version": "1.0.1",
+  "version": "1.0.2",
   "packages": [
     {
       "registryType": "oci",
@@ -14,6 +14,17 @@
       "transport": {
         "type": "stdio"
       }
+    }
+  ],
+  "title": "Secrets Audit — Leaked API Key & Secret Detector",
+  "websiteUrl": "https://github.com/eltociear/secrets-audit-mcp",
+  "icons": [
+    {
+      "src": "https://raw.githubusercontent.com/eltociear/skill-audit-mcp/main/assets/logo.png",
+      "mimeType": "image/png",
+      "sizes": [
+        "400x400"
+      ]
     }
   ]
 }
